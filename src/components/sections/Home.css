@@ -1,0 +1,11 @@
+#home {
+    font-size: 30px;
+    margin-top: 70px;
+    text-align: center;
+    text-decoration: underline;
+}
+
+#home-img {
+    width: 850px;
+    height: 400px;
+}

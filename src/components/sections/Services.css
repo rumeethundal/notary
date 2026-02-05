@@ -1,0 +1,27 @@
+#services-container {
+    margin: 0 35px 0 35px;
+}
+
+.services-title {
+    text-align: center;
+    font-size: 50px;
+    text-decoration: underline;
+    margin-bottom: 50px;
+}
+
+.services-list {
+    align-items: center;
+    text-align: center;
+    display: flex;
+    gap: 100px;
+    justify-content: center;  
+}
+
+.service {
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+}

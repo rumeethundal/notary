@@ -1,0 +1,6 @@
+html, body {
+  overflow-x: hidden;
+  background-color: #f1eee9; 
+  scroll-behavior: smooth;
+};
+

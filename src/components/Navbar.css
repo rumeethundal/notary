@@ -1,0 +1,36 @@
+
+.navbar {    
+  width: 100%;
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 16px 32px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.navbar h1 {
+  margin: 0;
+  font-size: 30px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 100px;
+  padding-right: 100px; 
+  font-size: 20px;
+}
+
+a:link {
+  text-decoration: none;
+  color: black;
+}
+
+a:visited {
+  color: black
+}
+
+a:hover {
+  text-decoration: none;
+  color: rgb(69, 69, 69);
+}
