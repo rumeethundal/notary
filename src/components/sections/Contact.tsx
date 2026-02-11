@@ -8,7 +8,7 @@ const Contact = () => {
             <p>
                 Phone: (916) 712 - 9496
                 <br />
-                Email: contact@notary.com
+                Email: bhundal.notary@gmail.com
             </p>
         </section>
     );
