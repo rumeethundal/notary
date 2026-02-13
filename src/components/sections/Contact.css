@@ -8,16 +8,16 @@
 .contact-title {
     text-decoration: underline;
     font-size: 50px;
-    margin-bottom: 10px;
-}
-
-.contact-subtitle {
-    font-size: 30px;
     margin-bottom: 20px;
 }
 
-#contact-section p {
+.contact-subtitle {
     font-size: 20px;
+    margin-bottom: 20px;
+}
+
+#contact-section h2 {
+    font-size: 25px;
     text-align: center;
     margin-bottom: 50px;
 }
