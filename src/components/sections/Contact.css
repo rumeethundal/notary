@@ -12,11 +12,11 @@
 }
 
 .contact-subtitle {
-    font-size: 20px;
+    font-size: 25px;
     margin-bottom: 20px;
 }
 
-#contact-section h2 {
+.contact-info {
     font-size: 25px;
     text-align: center;
     margin-bottom: 50px;
