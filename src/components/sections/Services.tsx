@@ -1,10 +1,9 @@
 import "./Services.css";
 
 const Services = () => {
-  // testing
   return (
     <section className="services-container">
-      <h1 className="services-title">Our Services</h1>
+      <h2 className="services-title">Our Services</h2>
 
       <div className="services-list">
         <Service
@@ -40,7 +39,7 @@ const Service = ({
 }) => {
   return (
     <div className="service">
-      <h2>{title}</h2>
+      <h3>{title}</h3>
       <p>{description}</p>
     </div>
   );

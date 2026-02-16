@@ -3,7 +3,7 @@ import './Navbar.css';
 const Navbar = () => {
     return (
         <nav className="navbar">
-            <h1>BHundal Notary</h1>
+            <header className='navbar-header'>BHundal Notary</header>
             <ul className="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#services">Services</a></li>
