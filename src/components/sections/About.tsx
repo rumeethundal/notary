@@ -3,7 +3,7 @@ import './About.css';
 const About = () => {
     return (
         <section id="about-container">
-            <h1 className="about-title">About Us</h1>
+            <h2 className="about-title">About Us</h2>
             <p className="about-text">
                 BHundal Notary provides professional and dependable notary services with a focus on accuracy, 
                 convenience, and customer care. We offer mobile notary services to meet clients at homes, 
